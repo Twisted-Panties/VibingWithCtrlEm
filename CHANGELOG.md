@@ -1,3 +1,8 @@
+## [1.0.1] - 2026-12-03
+### Added
+- Added support for the new CtrlEm `liveWallpaper` command (defaults to 75% intensity for 1500 ms).
+- Automatic configuration migration that non-destructively adds `liveWallpaper` to existing user configuration files without modifying custom settings.
+
 ## [1.0.0] - 2026-11-15
 ### Added
 - Added support for the new CtrlEm `liveView` command (defaults to 75% intensity for 1500 ms).

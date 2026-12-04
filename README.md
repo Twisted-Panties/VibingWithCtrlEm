@@ -157,6 +157,7 @@ The following mappings ship as defaults and reflect common CtrlEm event types:
 |---|---|---|
 | `changeWallpaper` | 0.50 | 750 ms |
 | `liveView` | 0.75 | 1500 ms |
+| `liveWallpaper` | 0.75 | 1500 ms |
 | `lockinput` | 0.90 | 1000 ms |
 | `openPage` | 0.40 | 500 ms |
 | `openshock` | 0.65 | 1000 ms |
